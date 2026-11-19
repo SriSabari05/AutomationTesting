@@ -51,3 +51,4 @@ public class TextBoxPage extends BasePage {
         return getElementText(outputEmail);
     }
 }
+ 
